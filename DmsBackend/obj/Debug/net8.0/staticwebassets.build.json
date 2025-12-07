@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "LTi+U5s7choFEDpdoIEK+hm1NkBBIglEAuS+VMFtRwI=",
+  "Source": "DmsBackend",
+  "BasePath": "_content/DmsBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

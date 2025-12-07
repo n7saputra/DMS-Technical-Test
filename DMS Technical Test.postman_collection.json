@@ -1,0 +1,99 @@
+{
+	"info": {
+		"_postman_id": "f59f965a-e690-4607-bf65-241c887ce539",
+		"name": "DMS Technical Test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19289672"
+	},
+	"item": [
+		{
+			"name": "Test Dukcapil",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"Nik\": \"0001234567890\",\n  \"Nama\": \"Putra\",\n  \"TanggalLahir\": \"1993-01-05\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5142/thirdparty/dukcapil/check",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5142",
+					"path": [
+						"thirdparty",
+						"dukcapil",
+						"check"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Test SLIK",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"Nik\": \"1234567890\",\n  \"Nama\": \"Budi\",\n  \"TanggalLahir\": \"1990-01-01\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5142/thirdparty/slik/check",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5142",
+					"path": [
+						"thirdparty",
+						"slik",
+						"check"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Test LOS Lead",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"Nik\": \"111123\",\n  \"Nama\": \"Budi\",\n  \"TanggalLahir\": \"1990-01-01\",\n  \"SelfiePath\": \"selfie.jpg\",\n  \"KtpPath\": \"ktp.jpg\",\n  \"Status\": \"submitted\"\n}\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5142/los/lead",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5142",
+					"path": [
+						"los",
+						"lead"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
